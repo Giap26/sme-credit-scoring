@@ -1,0 +1,3 @@
+,AUC,AUC (độ lệch),Gini,KS
+Logistic (WOE),0.945,0.046,0.891,0.858
+XGBoost (WOE),0.916,0.058,0.833,0.827
